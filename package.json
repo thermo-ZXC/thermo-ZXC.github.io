@@ -1,0 +1,9 @@
+{
+  "name": "xinchen-zhou-homepage",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Xinchen Zhou's bilingual academic homepage for GitHub Pages",
+  "scripts": {
+    "preview": "node preview.mjs"
+  }
+}
