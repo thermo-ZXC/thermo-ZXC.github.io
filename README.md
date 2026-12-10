@@ -55,7 +55,7 @@ An asterisk after an author marks the corresponding author. BibTeX author fields
 
 ## Sources
 
-Profile text, the seven works, projects, and honors follow the [College of Science faculty page](https://lxy.usst.edu.cn/_t710/2026/0304/c2208a356686/page.htm) published on **March 4, 2026**. English wording for the biography, research themes, and job title is a translation of that page. The portrait is from the same page and has not been retouched.
+Profile text, the seven works, projects, and honors follow the [School of Physics faculty page](https://jcxb.usst.edu.cn/2026/0608/c18155a366286/page.htm), last updated on **May 29, 2026**. The School of Physics sits within the Faculty of Basic Sciences. English names follow the [faculty’s English introduction](https://jcxb.usst.edu.cn/18104/list.htm). The portrait comes from the earlier faculty profile and has not been retouched.
 
 DOIs were checked against publisher pages and public bibliographic records. Diagrams are original illustrations of the research themes, not experimental data. The page does not add unconfirmed openings, group members, citation counts, or a GitHub account.
 

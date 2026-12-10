@@ -9,7 +9,7 @@ const publications = [
   {id:'zhou2020additives',type:'article',year:2020,title:'Aluminum ammonium sulfate dodecahydrate with multiple additives as composite phase change materials for thermal energy storage',authors:'Xinchen Zhou, Xuelai Zhang*, Qinyue Zheng',bibAuthors:'Zhou, Xinchen and Zhang, Xuelai and Zheng, Qinyue',journal:'Energy & Fuels',volume:'34',pages:'7607–7615',doi:'10.1021/acs.energyfuels.0c00781'}
 ];
 
-const sourceUrl = 'https://lxy.usst.edu.cn/_t710/2026/0304/c2208a356686/page.htm';
+const sourceUrl = 'https://jcxb.usst.edu.cn/2026/0608/c18155a366286/page.htm';
 let selectedFilter = 'all';
 let selectedPublication = null;
 const list = document.getElementById('publication-list');
