@@ -5,9 +5,9 @@ English academic homepage for GitHub Pages. Plain HTML, CSS, and JavaScript, wit
 ## On this page
 
 - Biography, portrait, and three research themes
-- Seven selected works, with type filters, DOI links, and BibTeX copy or download
+- Thirteen works from the public ORCID record, with type filters, DOI links, and BibTeX copy or download
 - Education and appointments, current projects, honors, and academic service
-- Email, ORCID, and the official faculty profile
+- Email and the official faculty profile
 - Mobile navigation, keyboard access, and print styles
 
 ## Local preview
